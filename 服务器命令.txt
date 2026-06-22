@@ -1,0 +1,8 @@
+windows系统：
+./opensim.exe run --saas_endpoint "https://qianxing-api.risenlighten.com"
+
+
+ubuttu系统：
+wget https://qianxing.risenlighten.com/desktop-release/opensim/upgrade.sh
+chmod +x upgrade.sh
+./upgrade.sh /data/lasvsim
